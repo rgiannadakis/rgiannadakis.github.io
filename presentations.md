@@ -23,7 +23,7 @@ Giannadakis, R. (2025, June 28). Critical creativity: Engaging students with AI 
 </div>
 
 <div class="entry" markdown="1">
-Milio, R., <strong>Giannadakis, R.</strong>, & Lourentzaki, A. (2025, June 20). Creating ontoterminologies for antiquity: Workflow, challenges and solutions. Presented at the *4th International Conference on Multilingual Digital Terminology Today: Design, Representation Formats and Management Systems (MDTT 2025)*, Thessaloniki, Greece. <span class="badge-tag">Peer-reviewed</span>
+Milio, R., Lourentzaki, A., & <strong>Giannadakis, R.</strong> (2025, June 20). Creating ontoterminologies for antiquity: Workflow, challenges and solutions. Presented at the *4th International Conference on Multilingual Digital Terminology Today: Design, Representation Formats and Management Systems (MDTT 2025)*, Thessaloniki, Greece. <span class="badge-tag">Peer-reviewed</span>
 </div>
 
 <div class="entry" markdown="1">
