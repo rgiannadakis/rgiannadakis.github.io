@@ -15,12 +15,12 @@ linkedin: https://www.linkedin.com/in/rgiannadakis
 interests:
   - Greek lyric, especially Pindar and Sappho
   - Platonic philosophy
-  - Senecan tragedy
-  - poetics
-  - aesthetics
+  - tragedy
   - digital humanities
   - knowledge modelling
   - ontoterminology
+  - poetics
+  - aesthetics
 permalink: /
 ---
 
